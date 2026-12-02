@@ -1,0 +1,4 @@
+with open("wrong_file.txt", "w") as f:
+    f.write("This is not a PyTorch model file")
+
+print("fake_model.txt created. Upload this file to test wrong file type.")
