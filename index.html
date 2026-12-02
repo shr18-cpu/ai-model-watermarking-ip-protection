@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ModelWatermark</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">🛡 Model<span>Watermark</span></div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+  </nav>
+
+  <a href="#verify" class="btn-primary">Get Started</a>
+</header>
+
+<!-- HOME -->
+<section id="home" class="home-hero">
+
+  <div class="home-pill">🛡 AI Model Security Solution</div>
+
+  <h1 class="home-title">
+    Protecting <span>Intellectual Property</span><br />
+    in AI using Digital Watermarking
+  </h1>
+
+  <p class="home-subtitle">
+    Embed invisible digital watermarks into your AI models for secure ownership
+    verification.
+  </p>
+
+  <div class="home-actions">
+    <a href="#verify" class="btn-primary">Verify Your Model</a>
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="who">
+  <div class="who-pill">👥 About Us</div>
+
+  <h2 class="who-title">
+    Who <span>We Are</span>
+  </h2>
+
+  <p class="who-text">
+    A team of B.Tech CSE (Data Science) students building a secure framework
+    to protect AI intellectual property.
+  </p>
+
+  <div class="who-cards">
+    <div class="who-card">
+      <div class="who-avatar">A</div>
+      <h3>Ananya Joshi</h3>
+      <p>Team Member</p>
+    </div>
+
+    <div class="who-card">
+      <div class="who-avatar">M</div>
+      <h3>Mihika Pargai</h3>
+      <p>Team Member</p>
+    </div>
+
+    <div class="who-card">
+      <div class="who-avatar">S</div>
+      <h3>Shreya Shukla</h3>
+      <p>Team Member</p>
+    </div>
+  </div>
+</section>
+
+<!-- VERIFY -->
+<section id="verify" class="section dark">
+  <h2>Verify <span>Your Model</span></h2>
+
+  <form id="uploadForm" class="upload-box">
+    <input type="file" id="modelFile" accept=".pth" required />
+    <button type="submit" class="btn-primary">Verify Model</button>
+  </form>
+
+  <div id="result"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
